@@ -24,7 +24,7 @@
     "district": "Fechenheim",
     "formatted": "Martin-Böff-Gasse 5"
   },
-  "inscription": "Hier wohnte Hedwig Strauss;Deportation 22.11.1941 nach Kaunas",
+  "inscription": "Hier wohnte \nHedwig Strauss \nJG. 1904 \nDeportiert 1941 \nKaunas \nErmordet 25.11.1941",
   "laying_date": "2008-04-24",
   "artist": null,
   "material": null,
@@ -76,14 +76,14 @@
   ],
   "enrichers": {
     "osm": {
-      "fetched_at": "2026-11-09T10:35:28+00:00"
+      "fetched_at": "2026-11-23T11:30:53+00:00"
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-16T10:19:43+00:00",
+      "fetched_at": "2026-11-23T11:30:55+00:00",
       "found": true
     },
     "stolpersteine_frankfurt_de": {
-      "fetched_at": "2026-11-16T10:20:00+00:00",
+      "fetched_at": "2026-11-23T11:31:22+00:00",
       "list_stand": "2026-11-06",
       "found": true
     }

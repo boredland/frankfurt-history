@@ -13,16 +13,13 @@
     "birth_date": "1895-09-15",
     "death_date": null,
     "birth_place": null,
-    "death_place": null,
-    "birth_name": "Ornstein",
-    "victim_group": "jüdisch verfolgt",
-    "fate": "7.5.1942 Ghetto Izbica, Vernichtungslager Sobibor"
+    "death_place": null
   },
   "address": {
     "street": "Gaußstraße",
     "house_number": "14",
     "postcode": null,
-    "district": "Nordend",
+    "district": null,
     "formatted": "Gaußstraße 14"
   },
   "inscription": "Hier wohnte Erna May geb. Gottlieb Jg. 1895 deportiert 8.5.1942 Izbica und Sobibor ermordet",
@@ -82,10 +79,10 @@
   ],
   "enrichers": {
     "osm": {
-      "fetched_at": "2026-11-09T10:35:29+00:00"
+      "fetched_at": "2026-11-23T11:30:53+00:00"
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-16T10:19:43+00:00",
+      "fetched_at": "2026-11-23T11:30:54+00:00",
       "found": true
     },
     "stolpersteine_frankfurt_de": {

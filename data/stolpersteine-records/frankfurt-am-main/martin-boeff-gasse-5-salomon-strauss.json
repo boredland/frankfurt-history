@@ -24,7 +24,7 @@
     "district": "Fechenheim",
     "formatted": "Martin-Böff-Gasse 5"
   },
-  "inscription": "Hier wohnte Salomon Strauss;Deportation Opfer des Pogroms",
+  "inscription": "Hier wohnte \nSalomon Strauss \nJg. 1868 \nTot 11.11.1938 \nOpfer des Pogroms",
   "laying_date": "2008-04-24",
   "artist": null,
   "material": null,
@@ -76,14 +76,14 @@
   ],
   "enrichers": {
     "osm": {
-      "fetched_at": "2026-11-09T10:35:28+00:00"
+      "fetched_at": "2026-11-23T11:30:53+00:00"
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-16T10:19:43+00:00",
+      "fetched_at": "2026-11-23T11:30:55+00:00",
       "found": true
     },
     "stolpersteine_frankfurt_de": {
-      "fetched_at": "2026-11-16T10:20:00+00:00",
+      "fetched_at": "2026-11-23T11:31:22+00:00",
       "list_stand": "2026-11-06",
       "found": true
     }

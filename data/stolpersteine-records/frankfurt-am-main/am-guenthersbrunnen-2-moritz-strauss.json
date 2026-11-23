@@ -22,7 +22,7 @@
     "district": "Bergen-Enkheim",
     "formatted": "Am Günthersbrunnen 2"
   },
-  "inscription": null,
+  "inscription": "Hier wohnte \nMoritz Strauss \nJG. 1884 \nFlucht in den Tod \n29.1.1942",
   "laying_date": "2009-10-19",
   "artist": null,
   "material": null,
@@ -64,10 +64,10 @@
   ],
   "enrichers": {
     "osm": {
-      "fetched_at": "2026-11-09T10:35:28+00:00"
+      "fetched_at": "2026-11-23T11:30:53+00:00"
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-16T10:19:43+00:00",
+      "fetched_at": "2026-11-23T11:30:54+00:00",
       "found": true
     }
   }
