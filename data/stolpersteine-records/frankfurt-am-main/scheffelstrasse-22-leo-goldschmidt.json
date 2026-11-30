@@ -44,12 +44,12 @@
   "images": [],
   "enrichers": {
     "stolpersteine_frankfurt_de": {
-      "fetched_at": "2026-11-23T11:31:22+00:00",
+      "fetched_at": "2026-11-30T12:36:57+00:00",
       "list_stand": "2026-11-06",
       "found": true
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-23T11:30:57+00:00",
+      "fetched_at": "2026-11-30T12:36:36+00:00",
       "found": false,
       "bios": 0,
       "images": 0

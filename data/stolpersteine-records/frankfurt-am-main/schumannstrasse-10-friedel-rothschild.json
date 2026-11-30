@@ -40,7 +40,7 @@
   "images": [],
   "enrichers": {
     "osm": {
-      "fetched_at": "2026-11-23T11:30:54+00:00"
+      "fetched_at": "2026-11-30T12:36:26+00:00"
     },
     "stolpersteine_frankfurt_de": {
       "fetched_at": "2026-11-02T10:16:21+00:00",
@@ -48,7 +48,7 @@
       "found": true
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-23T11:30:58+00:00",
+      "fetched_at": "2026-11-30T12:36:36+00:00",
       "found": false,
       "bios": 0,
       "images": 0

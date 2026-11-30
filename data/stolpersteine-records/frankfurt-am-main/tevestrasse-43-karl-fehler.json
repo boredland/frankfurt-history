@@ -64,10 +64,10 @@
   ],
   "enrichers": {
     "osm": {
-      "fetched_at": "2026-11-23T11:30:53+00:00"
+      "fetched_at": "2026-11-30T12:36:25+00:00"
     },
     "frankfurt_de": {
-      "fetched_at": "2026-11-23T11:30:55+00:00",
+      "fetched_at": "2026-11-30T12:36:27+00:00",
       "found": true
     }
   }
