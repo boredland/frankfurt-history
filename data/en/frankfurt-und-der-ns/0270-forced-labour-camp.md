@@ -3,7 +3,7 @@ id: 270
 title: "Forced labour camp"
 subtitle: "Röderbergweg 122"
 coordinates: [50.116298513051184, 8.71179306202885]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:36"
 categories:
   - "Places"
   - "Verfolgung Kategorie"
@@ -26,7 +26,7 @@ Röderbergfelsenkeller Wilhelm Mank was a restaurant at Röderbergweg 122 that s
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 
 
 ## Links

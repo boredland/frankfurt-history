@@ -3,7 +3,7 @@ id: 358
 title: "Forced labour camp"
 subtitle: "Orber Straße 8"
 coordinates: [50.129607, 8.750891]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Places"
   - "Verfolgung Kategorie"
@@ -26,5 +26,5 @@ The Naxos Union abrasives and sanding machine factory made use of forced laboure
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

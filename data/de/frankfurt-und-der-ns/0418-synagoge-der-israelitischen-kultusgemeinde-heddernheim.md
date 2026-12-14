@@ -3,7 +3,7 @@ id: 418
 title: "Synagoge der Israelitischen Kultusgemeinde Heddernheim"
 subtitle: "Alt Heddernheim 33"
 coordinates: [50.1575376, 8.6485421]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
   - "Verfolgung Kategorie"
@@ -28,5 +28,5 @@ Die Synagoge wurde um 1760 erbaut und ersetzte ein älteres, baufälliges Gottes
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

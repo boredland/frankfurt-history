@@ -3,7 +3,7 @@ id: 1807
 title: "Fertsch-Finger‘sches Haus"
 subtitle: "Paulsplatz nahe Seufzerbrücke"
 coordinates: [50.111125, 8.68149]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "19. Jahrhundert"
   - "20. Jahrhundert"
@@ -28,7 +28,7 @@ Im Fertsch-Finger‘schen Haus, das bis 1900 am Paulsplatz stand, veranstaltete 
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 
 
 ## Links

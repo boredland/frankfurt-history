@@ -3,7 +3,7 @@ id: 379
 title: "Forced labor camp for Sinti and Roma"
 subtitle: "Kruppstraße 100-102"
 coordinates: [50.139734604638335, 8.744415309106245]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Places"
   - "Verfolgung Kategorie"
@@ -33,5 +33,5 @@ The head of the Himmelheber camp stood trial in 1948 and was acquitted on appeal
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

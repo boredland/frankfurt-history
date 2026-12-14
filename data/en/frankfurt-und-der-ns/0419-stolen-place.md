@@ -3,7 +3,7 @@ id: 419
 title: "Stolen place"
 subtitle: "Mörikestraße 3"
 coordinates: [50.13969713018714, 8.668010681741773]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Verfolgung Kategorie"
   - "Places"
@@ -29,5 +29,5 @@ This house belonged to the lawyer Dr. Robert Maximilian Cahn and his wife Mathil
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 1811
 title: "Ph. Mayfarth & Co."
 subtitle: "Hanauer Landstraße 169–171"
 coordinates: [50.113105, 8.716375]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "19th century"
   - "20th century"
@@ -28,7 +28,7 @@ The establishment of German colonies in Africa and Oceania also promised profita
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 
 
 ## Links

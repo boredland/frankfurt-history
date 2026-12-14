@@ -3,7 +3,7 @@ id: 359
 title: "Bürgerhospital"
 subtitle: "Nibelungenallee 37-41"
 coordinates: [50.1306700084765, 8.686732254386044]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Verfolgung Kategorie"
   - "Orte"
@@ -26,5 +26,5 @@ Ab 1935 wurden vom medizinischen Personal des Bürgerhospitals Zwangssterilisati
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

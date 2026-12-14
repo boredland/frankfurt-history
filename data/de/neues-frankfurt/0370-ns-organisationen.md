@@ -3,7 +3,7 @@ id: 370
 title: "NS-Organisationen"
 subtitle: "Hasengasse 2"
 coordinates: [50.112484, 8.684443]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 filters:
   - "Siedlungen und Wohnbauten"
 ---
@@ -26,5 +26,5 @@ Hier gestattete der Vermieter erstmals ein öffentlich sichtbares Hinweisschild 
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

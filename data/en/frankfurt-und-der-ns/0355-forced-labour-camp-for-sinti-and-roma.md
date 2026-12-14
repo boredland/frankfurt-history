@@ -3,7 +3,7 @@ id: 355
 title: "Forced Labour Camp for Sinti and Roma"
 subtitle: "Dieselstraße 40"
 coordinates: [50.12086203145634, 8.744984024811146]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:36"
 categories:
   - "Places"
   - "Verfolgung Kategorie"
@@ -30,5 +30,5 @@ In August 1937, the City of Frankfurt set up an internment camp for Sinti and Ro
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

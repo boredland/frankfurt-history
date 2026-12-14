@@ -3,7 +3,7 @@ id: 355
 title: "Zwangslager für Sinti und Roma"
 subtitle: "Dieselstraße 40"
 coordinates: [50.12086203145634, 8.744984024811146]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:36"
 categories:
   - "Orte"
   - "Verfolgung Kategorie"
@@ -30,5 +30,5 @@ Die Stadt Frankfurt richtete hier ab August 1937 ein Zwangslager für Sinti und 
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 137
 title: "Synagoge Bockenheim"
 subtitle: "Schlossstraße 3-5"
 coordinates: [50.121836, 8.639354]
-updated_at: "2026-04-15 14:24:45"
+updated_at: "2026-12-09 13:12:23"
 categories:
   - "Erinnern und Gedenken"
   - "Orte"

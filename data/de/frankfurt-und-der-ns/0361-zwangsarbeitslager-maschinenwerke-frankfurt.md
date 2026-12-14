@@ -3,7 +3,7 @@ id: 361
 title: "Zwangs­arbeitslager Maschinenwerke Frankfurt"
 subtitle: "Schwedlerstraße 2-4"
 coordinates: [50.11351772487001, 8.72026083883631]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
   - "Verfolgung Kategorie"
@@ -27,5 +27,5 @@ Das Werksgelände wurde am 4. Oktober 1943 durch Bomben vollständig zerstört u
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

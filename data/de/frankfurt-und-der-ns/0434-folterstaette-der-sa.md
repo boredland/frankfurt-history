@@ -3,7 +3,7 @@ id: 434
 title: "Folterstätte der SA"
 subtitle: "Bockenheimer Anlage   15"
 coordinates: [50.117536857707066, 8.67508451296072]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
   - "Verfolgung Kategorie"
@@ -26,5 +26,5 @@ Hier befand sich das Haus der Freimaurerloge Carl zur aufgehenden Sonne, die 181
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

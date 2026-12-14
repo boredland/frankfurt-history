@@ -3,7 +3,7 @@ id: 362
 title: "Emigration Advice Office"
 subtitle: "Braubachstraße 30-32"
 coordinates: [50.111179, 8.682562]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Widerstand Kategorie"
 filters:
@@ -25,5 +25,5 @@ With Adolf Hitler's appointment as Reich Chancellor on January 30, 1933, more an
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

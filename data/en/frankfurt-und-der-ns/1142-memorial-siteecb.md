@@ -3,7 +3,7 @@ id: 1142
 title: "Memorial site/ECB"
 subtitle: "Inclusive educational vacation \"Your city and National Socialism\""
 coordinates: [50.10972368758075, 8.70559524513679]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:36"
 categories:
   - "Inclusive educational vacation \"Your city and National Socialism\""
 filters:
@@ -25,7 +25,7 @@ This video was created as part of the inclusive educational vacation "Your City 
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 
 
 ## Video

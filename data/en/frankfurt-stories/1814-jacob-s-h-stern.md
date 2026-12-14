@@ -3,7 +3,7 @@ id: 1814
 title: "Jacob S. H. Stern"
 subtitle: "Große Gallusstraße 18"
 coordinates: [50.111376, 8.673117]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "19th century"
   - "20th century"
@@ -29,7 +29,7 @@ Another partner, Paul Stern, was a member of the supervisory board of the Deutsc
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 
 
 ## Links

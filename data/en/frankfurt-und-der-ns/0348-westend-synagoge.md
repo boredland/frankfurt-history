@@ -3,7 +3,7 @@ id: 348
 title: "Westend Synagoge"
 subtitle: "Freiherr-vom-Stein-Straße 28-32"
 coordinates: [50.1210878535171, 8.66421068710309]
-updated_at: "2026-04-15 14:33:54"
+updated_at: "2026-12-09 13:14:12"
 categories:
   - "Places"
   - "Self-assertion and resistance"
@@ -18,7 +18,7 @@ filters:
 ![Westend Synagogue, Freiherr-vom-Stein-Straße 28-32](../../images/fd5c07293bd77b08600cefeef0136ce2_original.jpg)
 *ca. 1911 — Author: unbekannt | License: Institut für Stadtgeschichte, Frankfurt Best. S7A Nr. 2009-145 | Description: Westend Synagogue, Freiherr-vom-Stein-Straße 28-32*
 
-Beim Pogrom am 10. November 1938 widersetzte sich der langjährige katholische Hausmeister der Westendsynagoge trotz massiver Gewalt, den SA-Leuten und Hitler-Jungen, die in das Gotteshaus eindringen und es brandschatzen wollten, den Schlüssel zu übergeben. Erst nachdem die Nationalsozialisten den Mann fast erschlagen hatten, gelangten sie in die Synagoge, die sie erheblich demolierten.
+During the pogrom on November 10, 1938, the longtime Catholic caretaker of the Westend Synagogue resisted—despite massive violence—the SA and Hitler Youth—who were trying to break into the house of worship and set it on fire—from handing over the key. Only after the National Socialists had nearly beaten the man to death did they gain entry to the synagogue, which they severely vandalized.
 
 *Author: HMF | License: CC BY-SA 4.0*
 

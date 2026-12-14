@@ -3,7 +3,7 @@ id: 120
 title: "Finanzamt Frankfurt-Außenbezirk, Verwertungsstelle für entzogenes Vermögen antisemitisch Verfolgter"
 subtitle: "Hochstraße 2-4"
 coordinates: [50.1167818, 8.6771563]
-updated_at: "2026-04-14 19:57:40"
+updated_at: "2026-12-09 13:09:12"
 categories:
   - "Orte"
 filters:

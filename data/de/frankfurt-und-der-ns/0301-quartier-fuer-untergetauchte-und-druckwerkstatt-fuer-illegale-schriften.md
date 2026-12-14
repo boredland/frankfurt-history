@@ -3,7 +3,7 @@ id: 301
 title: "Quartier für Untergetauchte und Druckwerkstatt für illegale Schriften"
 subtitle: "An der Staufenmauer 11"
 coordinates: [50.1140022, 8.6876823]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
   - "Widerstand Kategorie"
@@ -26,5 +26,5 @@ In der Wohnung des Ehepaares Maria und Franz Heesen fanden Untergetauchte ein si
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 107
 title: "Forced labour camp"
 subtitle: "Mainzer Landstraße 134-142"
 coordinates: [50.10713239462759, 8.654060589576572]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Places"
   - "Verfolgung Kategorie"
@@ -26,5 +26,5 @@ The Telefonbau & Normalzeit telecommunications company made use of forced labour
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

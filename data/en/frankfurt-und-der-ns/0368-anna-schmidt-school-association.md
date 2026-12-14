@@ -3,7 +3,7 @@ id: 368
 title: "Anna Schmidt School Association"
 subtitle: "Mainzer Landstraße 37"
 coordinates: [50.11031834959519, 8.665472321002568]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Places"
   - "Widerstand Kategorie"
@@ -26,5 +26,5 @@ Käthe Heisterbergk had become the headmistress of the Anna Schmidt private girl
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

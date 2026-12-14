@@ -3,7 +3,7 @@ id: 369
 title: "Zwangsarbeitslager"
 subtitle: "Emser Straße"
 coordinates: [50.1141670514955, 8.639787794467809]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
 filters:
@@ -27,5 +27,5 @@ Hier betrieben die VDM Luftfahrtwerke ein Zwangsarbeitslager, das seit 1942 best
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 368
 title: "Schulverein Studienanstalt Anna Schmidt"
 subtitle: "Mainzer Landstraße 37"
 coordinates: [50.11031834959519, 8.665472321002568]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
   - "Widerstand Kategorie"
@@ -26,5 +26,5 @@ Das private Mädchengymnasium Anna Schmidt war unter der Leitung von Käthe Heis
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 384
 title: "Zwangsarbeitslager"
 subtitle: "Kleyerstraße 79-87"
 coordinates: [50.096183, 8.628411]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Orte"
 filters:
@@ -25,5 +25,5 @@ Die Telefonbau & Normalzeit GmbH Lehner & Co setzte ab 1942 Zwangsarbeiter*innen
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 2060
 title: "Institute for vocational education - draft"
 subtitle: "Tilly-Edinger-Platz/Georg-Voigt-Straße"
 coordinates: [50.1159, 8.64978]
-updated_at: "2026-10-13 11:46:57"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Bildung, Gesundheit, Gemeinschaft Orte"
 filters:
@@ -35,5 +35,5 @@ www.martin-elsaesser.de/projekte/berufspaedagogisches-institut-der-stadt-frankfu
 
 <!-- gallery:standard -->
 ![Draft of the institute for vocational education in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
+*unknown — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Draft of the institute for vocational education in Bockenheim*
 

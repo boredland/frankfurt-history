@@ -3,7 +3,7 @@ id: 2060
 title: "Berufspädagogisches Institut - Entwurf"
 subtitle: "Tilly-Edinger-Platz/Georg-Voigt-Straße"
 coordinates: [50.1159, 8.64978]
-updated_at: "2026-10-13 11:46:57"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Bildung, Gesundheit, Gemeinschaft Orte"
 filters:
@@ -37,5 +37,5 @@ www.martin-elsaesser.de/projekte/berufspaedagogisches-institut-der-stadt-frankfu
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 348
 title: "Westendsynagoge"
 subtitle: "Freiherr-vom-Stein-Straße 28-32"
 coordinates: [50.1210878535171, 8.66421068710309]
-updated_at: "2026-04-15 14:33:54"
+updated_at: "2026-12-09 13:14:12"
 categories:
   - "Orte"
   - "Selbstbehauptung und Widerstand"

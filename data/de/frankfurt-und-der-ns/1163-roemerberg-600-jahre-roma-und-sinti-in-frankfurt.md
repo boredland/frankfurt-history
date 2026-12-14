@@ -3,7 +3,7 @@ id: 1163
 title: "Römerberg – 600 Jahre Roma und Sinti in Frankfurt"
 subtitle: "Römerberg"
 coordinates: [50.1105355, 8.6816325]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:36"
 categories:
   - "Erinnern und Gedenken"
 filters:
@@ -29,5 +29,5 @@ Seit dem Mittelalter wurden in Frankfurt zwei große Messen im Jahr abgehalten �
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

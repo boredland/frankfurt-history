@@ -3,7 +3,7 @@ id: 362
 title: "Auswandererberatungsstelle"
 subtitle: "Braubachstraße 30-32"
 coordinates: [50.111179, 8.682562]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Widerstand Kategorie"
 filters:
@@ -25,5 +25,5 @@ Mit Adolf Hitlers Ernennung zum Reichskanzler am 30. Januar 1933 traten nach und
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

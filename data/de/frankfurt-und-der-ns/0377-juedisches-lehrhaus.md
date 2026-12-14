@@ -3,7 +3,7 @@ id: 377
 title: "Jüdisches Lehrhaus"
 subtitle: "Fuchshohl 13"
 coordinates: [50.1458649, 8.6534873]
-updated_at: "2026-10-13 11:46:14"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "Widerstand Kategorie"
   - "Selbstbehauptung und Widerstand"
@@ -26,5 +26,5 @@ Von 1936 bis 1938 befand sich im Fuchshohl 13 die Geschäftsstelle des von Marti
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 

@@ -3,7 +3,7 @@ id: 1812
 title: "Ethnographische Objekte im Haus »Zu den Drey Königen«"
 subtitle: "Zeil/Ecke Große Eschenheimer Straße (Gebäude von Galeria Frankfurt)"
 coordinates: [50.114335268567885, 8.67984985114822]
-updated_at: "2026-10-13 11:46:15"
+updated_at: "2026-12-09 13:18:37"
 categories:
   - "19. Jahrhundert"
 filters:
@@ -27,7 +27,7 @@ Die Frankfurter Malerin Louise von Barckhaus-Wiesenhütten heiratete 1805 den ni
 
 <!-- gallery:standard -->
 ![Entwurf des Berufspädagogischen Instituts in Bockenheim](../../images/Berufspaed_a8a05340ab0fdaf68bfcf1731a24771e_original.jpg)
-*Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
+*Unbekannt — Author: Martin Elsaesser | License: Martin Elsaesser: Bauten und Entwürfe aus den Jahren 1924–1932, Berlin 1933 | Description: Entwurf des Berufspädagogischen Instituts in Bockenheim*
 
 
 ## Links
