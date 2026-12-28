@@ -469,7 +469,8 @@
             "subtitle": "im Bahnhofsviertel",
             "colour": "winered",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -525,7 +526,8 @@
         "subtitle": "im Bahnhofsviertel",
         "colour": "winered",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -819,7 +821,8 @@
             "subtitle": "",
             "colour": "pink",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -875,7 +878,8 @@
         "subtitle": "",
         "colour": "pink",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -961,7 +965,8 @@
             "subtitle": "(1899-2024)",
             "colour": "darkgray",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -999,7 +1004,8 @@
         "subtitle": "(1899-2024)",
         "colour": "darkgray",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -1245,7 +1251,8 @@
             "subtitle": "(1820-1893)",
             "colour": "lightblue",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -1289,7 +1296,8 @@
         "subtitle": "(1820-1893)",
         "colour": "lightblue",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -1415,7 +1423,8 @@
             "subtitle": "",
             "colour": "firered",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -1459,7 +1468,8 @@
         "subtitle": "",
         "colour": "firered",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],

@@ -76,7 +76,8 @@
             "subtitle": "der Revolution",
             "colour": "orange",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -120,7 +121,8 @@
         "subtitle": "der Revolution",
         "colour": "orange",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -267,7 +269,8 @@
             "subtitle": "der Fraktionen",
             "colour": "purple",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -311,7 +314,8 @@
         "subtitle": "der Fraktionen",
         "colour": "purple",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -450,7 +454,8 @@
                   "subtitle": "Septemberunruhen",
                   "colour": "winered",
                   "icon": null,
-                  "published": 1
+                  "published": 1,
+                  "showFilter": 1
                 }
               ],
               "themeId": null
@@ -462,7 +467,8 @@
                 "subtitle": "Septemberunruhen",
                 "colour": "winered",
                 "icon": null,
-                "published": 1
+                "published": 1,
+                "showFilter": 1
               }
             ],
             "categories": [],
@@ -524,7 +530,8 @@
                     "subtitle": "Septemberunruhen",
                     "colour": "winered",
                     "icon": null,
-                    "published": 1
+                    "published": 1,
+                    "showFilter": 1
                   }
                 ],
                 "themeId": null
@@ -545,7 +552,8 @@
             "subtitle": "Septemberunruhen",
             "colour": "winered",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -583,7 +591,8 @@
         "subtitle": "Septemberunruhen",
         "colour": "winered",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -648,7 +657,8 @@
             "subtitle": "der Revolution",
             "colour": "orange",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -692,7 +702,8 @@
         "subtitle": "der Revolution",
         "colour": "orange",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -818,7 +829,8 @@
             "subtitle": "der Fraktionen",
             "colour": "purple",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -862,7 +874,8 @@
         "subtitle": "der Fraktionen",
         "colour": "purple",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -913,7 +926,8 @@
         "subtitle": "Septemberunruhen",
         "colour": "winered",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],

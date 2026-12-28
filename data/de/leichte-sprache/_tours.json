@@ -283,7 +283,8 @@
             "subtitle": "und die Revolution",
             "colour": "olive",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -327,7 +328,8 @@
         "subtitle": "und die Revolution",
         "colour": "olive",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
@@ -620,7 +622,8 @@
             "subtitle": "Perspektiven",
             "colour": "colored",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -664,7 +667,8 @@
         "subtitle": "und der NS",
         "colour": "red",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],

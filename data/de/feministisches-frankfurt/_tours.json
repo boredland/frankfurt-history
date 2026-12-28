@@ -137,7 +137,8 @@
             "subtitle": "Widerstands",
             "colour": "lila",
             "icon": null,
-            "published": 1
+            "published": 1,
+            "showFilter": 1
           }
         ]
       }
@@ -193,7 +194,8 @@
         "subtitle": "Widerstands",
         "colour": "lila",
         "icon": null,
-        "published": 1
+        "published": 1,
+        "showFilter": 1
       }
     ],
     "categories": [],
